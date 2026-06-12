@@ -1,0 +1,32 @@
+body{
+    font-family:arial;
+    background-color:black;
+    text-align:center;
+    margin-top:50px;
+
+}
+input{
+    width:250px;
+    padding:10px;
+    border-radius:2px;
+    border: 2px solid grey;
+}
+button{
+    background-color: aquamarine;
+    width:100px;
+    padding:10px;
+    border-radius:2px;
+    border:none
+}
+button:hover{
+    opacity:0.8;
+}
+li{
+    background-color: white;
+    width:200px;
+    height:40px;
+    margin:20px auto;
+    padding:20px;
+    display: flex;
+    justify-content: space-between;
+}
